@@ -29,10 +29,25 @@
 7. Unzip the file, you will get two files: The bot and the addon (both in folders for various reasons). Go to `DiscordBDS Bot` > `config.json`, and paste all the keys in order:
 <img src="https://i.imgur.com/0l3HNfD.png" width="450"/>
 
-- The config file is explained here: [[config file]]
+- The config file explained in short:
+  - `token` => Your bot token
+  - From `clientID` to `chatID` => All the id's you've copied through this tutorial (in order being step `3` and `6`)
+  - `Server port` (Default: 5056) => Basicaly the server port the addon will connect with
+  - `useRedmean` (Default: false) => A more accurate (and "resource eater") color conversion algorithm, used for role color conversion to Minecraft.
+  - `geyserEmbed` (Default: false) => Enables the skinhead pic, it uses GeyserAPI to get the skin head, it has a known issue *(Updating the skin head requires **joining a geyser server**)*, so its disabled by default
+  - `serverType` (UNUSED!!) => Changes between server-net (POST requests) and WebSocket
+  - `version` => Don't touch it please...
+ 
 
-8. You now have 2 ways
-   - If you are executing the bot (and the server) locally, you can use the **"localhost:port"** tag as a address (example: `localhost:8080`)
+8. You now have 2 ways:
+   - If you are executing the bot (and the server) locally, you can use the **"localhost:port"** tag as a address (example: `localhost:5056`)
+   - Or if you're using a host like `bot-hosting.net` change the server like this (`de2.bot-hosting.net:56032`)
+   - The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`
+<img src="https://i.imgur.com/O9hwVez.png" width="450"/>
+
+9. Enjoy! First start the bot and then the script!
+
+## Unused slash commands: explanation
 
 
 
