@@ -47,7 +47,5 @@
 
 9. Enjoy! First start the bot and then the script!
 
-## Unused slash commands: explanation
-
 
 
