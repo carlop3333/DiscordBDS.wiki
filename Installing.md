@@ -1,7 +1,3 @@
-# Welcome to this (wiki) tutorial!
-
-This first part of the wiki is going to be a ''Installing'' tutorial, on how to configure the bot and the server script (yeah, it doesn't look too hard to do, but it is...)
-
 ## Installing
 
 **So, this is what you will need:**
@@ -27,5 +23,16 @@ This first part of the wiki is going to be a ''Installing'' tutorial, on how to 
 5. Go to your Discord settings > `Advanced` > `Enable Developer Mode`
 <img src="https://i.imgur.com/iCpW3e2.png" width="600"/>
 
-TODO: NEED MORE STEPS
+6. Now click on `Copy Server ID` and paste it on a notepad, do the same with the channel you want the bot read/write (Appears as `Copy Channel ID`)
+<img src="https://i.imgur.com/BIQiLHY.png" width="200"/>
+
+7. Unzip the file, you will get two files: The bot and the addon (both in folders for various reasons). Go to `DiscordBDS Bot` > `config.json`, and paste all the keys in order:
+<img src="https://i.imgur.com/0l3HNfD.png" width="450"/>
+
+- The config file is explained here: [[config file]]
+
+8. You now have 2 ways
+   - If you are executing the bot (and the server) locally, you can use the **"localhost:port"** tag as a address (example: `localhost:8080`)
+
+
 
