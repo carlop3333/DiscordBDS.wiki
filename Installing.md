@@ -3,7 +3,7 @@
 **So, this is what you will need:**
 * A BDS **(Bedrock Dedicated Server)**
 * A site to host the bot (yeah 2 separate entities: the addon and the bot)
-* Node.js*
+* Deno
 
 1. Go to Discord's [Developer Portal](https://discord.com/developers/applications) and create a `New Application` (put a cool name or whatever you want) 
 <img src="https://i.imgur.com/CpRStnl.png" width="500"/>
@@ -45,7 +45,8 @@
    - The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`
 <img src="https://i.imgur.com/O9hwVez.png" width="450"/>
 
-9. Enjoy! First start the bot and then the script!
+9. Now go to the folder of the bot in your terminal (`denobot/bot`) and run `main.ts` (be sure of setting the options).
+10. Enjoy!
 
 
 
