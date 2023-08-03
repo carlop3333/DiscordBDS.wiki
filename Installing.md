@@ -5,6 +5,11 @@
 * A site to host the bot (yeah 2 separate entities: the addon and the bot)
 * Deno
 
+### IMPORTANT
+Download the file here: https://github.com/carlop3333/DiscordBDS/releases/tag/0.2.0
+
+## Instructions
+
 1. Go to Discord's [Developer Portal](https://discord.com/developers/applications) and create a `New Application` (put a cool name or whatever you want) 
 <img src="https://i.imgur.com/CpRStnl.png" width="500"/>
 
