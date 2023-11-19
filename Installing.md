@@ -6,7 +6,7 @@
 * Deno
 
 ### IMPORTANT
-Download the file here: https://github.com/carlop3333/DiscordBDS/releases/tag/0.2.0
+Download the latest release here: https://github.com/carlop3333/DiscordBDS/releases/
 
 ## Instructions
 
@@ -32,15 +32,15 @@ Download the file here: https://github.com/carlop3333/DiscordBDS/releases/tag/0.
 <img src="https://i.imgur.com/BIQiLHY.png" width="200"/>
 
 7. Unzip the file, you will get two files: The bot and the addon (both in folders for various reasons). Go to `DiscordBDS Bot` > `config.json`, and paste all the keys in order:
-<img src="https://i.imgur.com/0l3HNfD.png" width="450"/>
+<img src="https://i.imgur.com/Qp8pdRG.png" width="250"/>
 
 - The config file explained in short:
   - `token` => Your bot token
-  - From `clientID` to `chatID` => All the id's you've copied through this tutorial (in order being step `3` and `6`)
+  - From `clientID` to `chatID` (aka `global-chat`) => All the id's you've copied through this tutorial (in order being step `3` and `6`)
   - `Server port` (Default: 5056) => Basicaly the server port the addon will connect with
-  - `useRedmean` (Default: false) => A more accurate (and "resource eater") color conversion algorithm, used for role color conversion to Minecraft.
-  - `geyserEmbed` (Default: false) => Enables the skinhead pic, it uses GeyserAPI to get the skin head, it has a known issue *(Updating the skin head requires **joining a geyser server**)*, so its disabled by default
-  - `serverType` (UNUSED!!) => Changes between server-net (POST requests) and WebSocket
+  - `geyserEmbed` (Default: false) => Enables the skinhead pic, it uses GeyserAPI to get the skin head, it has a known issue *(Updating the skin head requires **joining a geyser server**)*, so its disabled by default... the `grabber` option is UNUSED
+  - `rankHandler` (Unused) => Allows (soon) to change the rank handler, that can be extended by addons...
+  - `disableExecute` (Default: true) => Disables the /execute Discord command, it's disabled by default so you can change the commands roles permissions in the `Server Settings` > `Integrations` > `Your DiscordBDS Bot` > `Commands`
   - `version` => Don't touch it please...
  
 
@@ -50,7 +50,7 @@ Download the file here: https://github.com/carlop3333/DiscordBDS/releases/tag/0.
    - The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`
 <img src="https://i.imgur.com/O9hwVez.png" width="450"/>
 
-9. Now go to the folder of the bot in your terminal (`denobot/bot`) and run `main.ts` (be sure of setting the options).
+9. Now go to the folder of the bot in your terminal (`denobot/bot`) and run `main.ts` (be sure of setting the options and using `--allow-net` and `--allow-read`).
 10. Enjoy!
 
 
