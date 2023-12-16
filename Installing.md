@@ -44,7 +44,7 @@ Download the latest release here: https://github.com/carlop3333/DiscordBDS/relea
   - `version` => Don't touch it please...
  
 
-8. You now have 2 ways:
+8. You now have 2 ways (This part is where the addon points to the deno server):
    - If you are executing the bot (and the server) locally, you can use the **"localhost:port"** tag as a address (example: `localhost:5056`)
    - Or if you're using a host like `bot-hosting.net` change the server like this (`de2.bot-hosting.net:56032`)
    - The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`
