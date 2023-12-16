@@ -44,10 +44,10 @@ Download the latest release here: https://github.com/carlop3333/DiscordBDS/relea
   - `version` => Don't touch it please...
  
 
-8. You now have 2 ways (This part is where the addon points to the deno server):
+8. This is the part where you **link the addon with the DiscordBDS Bot (the one you created)**, so ideally there are two ways:
    - If you are executing the bot (and the server) locally, you can use the **"localhost:port"** tag as a address (example: `localhost:5056`)
-   - Or if you're using a host like `bot-hosting.net` change the server like this (`de2.bot-hosting.net:56032`)
-   - The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`
+   - Or if you're hosting the **bot** on services like `bot-hosting.net` change the server like this (`de2.bot-hosting.net:56032`) \
+**The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`**
 <img src="https://i.imgur.com/O9hwVez.png" width="450"/>
 
 9. Now go to the folder of the bot in your terminal (`denobot/bot`) and run `main.ts` (be sure of setting the options and using `--allow-net` and `--allow-read`).
