@@ -46,7 +46,7 @@ Download the latest release here: https://github.com/carlop3333/DiscordBDS/relea
 
 8. This is the part where you **link the addon with the DiscordBDS Bot (the one you created)**, so ideally there are two ways:
    - If you are executing the bot (and the server) locally, you can use the **"localhost:port"** tag as a address (example: `localhost:5056`)
-   - Or if you're hosting the **bot** on services like `bot-hosting.net` change the server like this (`de2.bot-hosting.net:56032`) \
+   - Or if you're hosting the **bot** on services like `bot-hosting.net` change the server like this (`de2.bot-hosting.net:56032`) (for more info go to [[this tutorial | Using with External Hosting]]) \
 **The files are on `DiscordBDS BehaviorPack` > `scripts` > `config.js`**
 <img src="https://i.imgur.com/O9hwVez.png" width="450"/>
 
